@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"dagtask"
+	"github.com/aredoff/dagtask"
 )
 
 func main() {

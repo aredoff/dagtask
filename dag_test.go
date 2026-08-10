@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"dagtask"
+	"github.com/aredoff/dagtask"
 )
 
 func okTask(key string, deps ...string) dagtask.Task {

@@ -7,14 +7,14 @@ Built for runtime config apply: config is already in the DB, a diff turns into l
 ## Install
 
 ```
-go get dagtask
+go get github.com/aredoff/dagtask
 ```
-
-Local module, not published — vendor it or import from a sibling path.
 
 ## Usage
 
 ```go
+import "github.com/aredoff/dagtask"
+
 d := dagtask.New(
     dagtask.Task{Key: "save", DependsOn: []string{"fetch"}, Run: save},
     dagtask.Task{Key: "fetch", Run: fetch},
@@ -66,7 +66,12 @@ Limits concurrent **`Run` executions**, not goroutine count. Tasks can wait on d
 
 ## Examples
 
+Clone the repo and run:
+
 ```
+git clone https://github.com/aredoff/dagtask.git
+cd dagtask
+
 go run ./example/basic      # 2 and 3 in parallel, then 1
 go run ./example/pipeline   # fetch → transform → save
 go run ./example/diamond    # A → B,C → D

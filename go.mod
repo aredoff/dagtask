@@ -1,4 +1,4 @@
-module dagtask
+module github.com/aredoff/dagtask
 
 go 1.22
 

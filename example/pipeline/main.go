@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"log"
 
-	"dagtask"
+	"github.com/aredoff/dagtask"
 )
 
 func main() {
